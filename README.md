@@ -3,7 +3,6 @@
 Sou estudante da área de Tecnologia da Informação e utilizo este espaço para compartilhar projetos, exercícios e estudos que fazem parte da minha evolução na programação e análise de dados.
 
 
-
 \## Formação e estudos
 
 
